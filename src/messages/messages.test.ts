@@ -133,7 +133,7 @@ describe("messages", () => {
     expect(AR["hero.title.start.label"]).toBe("حان وقت البداية.");
     // The owner's lead (copy rewrite, owner rule 4): films are Video production, one of the 30 services.
     expect(EN["hero.lead"]).toBe("Events, films, campaigns and websites, from the first idea to launch day.");
-    expect(AR["hero.lead"]).toBe("فعاليات وأفلام وحملات ومواقع، من أول فكرة حتى يوم الإطلاق.");
+    expect(AR["hero.lead"]).toBe("فعاليات وفيديوهات وحملات ومواقع، من أول الفكرة حتى يوم الإطلاق.");
     // N05: the old second beat, said once as the eyebrow; two marketing CTAs in the plural command (D118).
     expect(EN["hero.eyebrow"]).toBe("Every second is planned.");
     expect(AR["hero.eyebrow"]).toBe("كل ثانية محسوبة.");
@@ -144,7 +144,7 @@ describe("messages", () => {
     expect(EN["hero.beatLead"]).toBeUndefined();
     expect(AR["hero.beatKey"]).toBeUndefined();
     expect(EN["megaMenu.headingLead"] + " " + EN["megaMenu.headingKey"]).toBe("One house. Five crafts.");
-    expect(AR["megaMenu.headingLead"] + " " + AR["megaMenu.headingKey"]).toBe("خمس حِرَف، يجمعها سقف واحد.");
+    expect(AR["megaMenu.headingLead"] + " " + AR["megaMenu.headingKey"]).toBe("خمس حِرَف، يجمعها مكان واحد.");
   });
 });
 

@@ -10,6 +10,10 @@
 !.yarn/releases
 !.yarn/versions
 
+.claude/
+.impeccable/
+.superpowers
+
 # testing
 /coverage
 
@@ -78,6 +82,11 @@ docs/checkpoints/m3/**/*.jpg
 .github/agents/
 .github/hooks/
 scripts/tmp/
+
+CLAUDE.md
+Agent.md
+
+
 
 # graphify knowledge graph (local navigation aid; rebuilt per file, never committed)
 graphify-out/
